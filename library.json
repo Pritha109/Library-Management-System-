@@ -1,0 +1,35 @@
+{
+    "books": [
+        {
+            "id": "B-9MUOX",
+            "title": "got",
+            "author": "tot",
+            "total_copies": 34,
+            "available_copies": 33,
+            "added_on": "2026-04-12 19:47:15"
+        },
+        {
+            "id": "B-D2T8J",
+            "title": "game of Thrones",
+            "author": "pritha",
+            "total_copies": 1,
+            "available_copies": 1,
+            "added_on": "2026-04-22 15:29:52"
+        }
+    ],
+    "members": [
+        {
+            "id": "M-S0B1D",
+            "name": "pritha",
+            "email": "pritha@gmai.lcom",
+            "borrowed": [
+                {
+                    "boook_id": "B-9MUOX",
+                    "title": "got",
+                    "borrow_on": "2026-04-12 22:27:03"
+                }
+            ],
+            "added_on": "2026-04-12 21:14:42"
+        }
+    ]
+}
